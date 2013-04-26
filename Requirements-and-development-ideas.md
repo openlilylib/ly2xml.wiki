@@ -93,6 +93,11 @@ Having all the moving parts in scheme would be nice and having an internal schem
 
 -
 
+Support for SXML conversion to/from XML is built into Guile 2.0 (LilyPond currently uses Guile 1.8):
+http://www.gnu.org/software/guile/manual/html_node/SXML.html#SXML (David Pirotte pointed this out.)
+
+-
+
 http://libmusicxml.sourceforge.net/ is mentioned as a potentially useful tool.
 
 -

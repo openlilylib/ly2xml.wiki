@@ -98,7 +98,7 @@ http://www.gnu.org/software/guile/manual/html_node/SXML.html#SXML (David Pirotte
 
 -
 
-http://libmusicxml.sourceforge.net/ is mentioned as a potentially useful tool.
+http://libmusicxml.sourceforge.net/ is mentioned as a potentially useful tool.  "The MusicXML library is a portable C++ library designed close to the MusicXML format and intended to facilitate MusicXML support."
 
 -
 

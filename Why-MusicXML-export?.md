@@ -43,3 +43,6 @@ But exporting LilyPond scores may also be useful for other target groups: People
 
 > - Producing better MIDI/Audio files
 - Using advanced arrangement functions (automatic orchestration/piano reduction etc.)
+
+Continue reading:  
+[[Requirements and development ideas]]

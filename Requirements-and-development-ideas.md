@@ -91,4 +91,12 @@ http://modis.ispras.ru/Lizorkin/sxml-tutorial.html#hevea:serializ
 So if all went well (ha ha) it would "just" be a matter of rearranging the scheme data from the music stream into SXML format, following the MusicXML specification.  Though I'm sure that's harder than it sounds.  
 Having all the moving parts in scheme would be nice and having an internal scheme version of the XML file might make it easier to (eventually, maybe) add in additional data that is not part of the music stream.  
 
+-
+
+http://libmusicxml.sourceforge.net/ is mentioned as a potentially useful tool.
+
+-
+
+This discussion on LilyPond's issue tracker gives a lot of insights:  
+http://code.google.com/p/lilypond/issues/detail?id=665
 

@@ -8,8 +8,8 @@ While it seems widely acknowledged that having an exchange format would be nice/
 This wiki should get us going for initial discussion.  
 As a starting point there is a collection of statements from the lilypond-user mailing list: 
 
-[[Why MusicXML export?]]  
+### [[Why MusicXML export?]]  
 Arguments for and discussion about the need for MusicXML support.
 
-[[Requirements and development ideas]]  
+### [[Requirements and development ideas]]  
 Thoughts on possible approaches and/or implementation strategies

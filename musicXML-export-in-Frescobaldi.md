@@ -1,0 +1,17 @@
+# Project overview
+In October 2013 the development of a musicXML-export function internal to Frescobaldi was started. The initial idea came from this repo, and was to use Frescobaldi's representation of the lilypond source code and convert that into a XML-structure. The hope is that this project can constitute a catalyst for the overall ly2xml-project and that some parts of it may be contributive to the development of a LilyPond function. 
+
+The script can roughly be divided into three different parts:
+1. The source code is parsed with the help of Frescobaldi's internal representation.
+2. The score is represented in an object/list structure where different variables etc are ordered in their right place in the score.
+3. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
+
+# Development progress
+## File structures supported
+1. Basic ly-snippet with just ly-music in curly brackets
+2. Score and Staff structure with ly-music in new Staff context.
+3. Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
+
+## MusicXML test suite
+The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported then exported to test the functionality of the script. If the output is without errors, the test case is added to the list below:
+* 01a-Pitches-Pitches.xml

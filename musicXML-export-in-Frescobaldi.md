@@ -11,6 +11,7 @@ The script can roughly be divided into three different parts:
 1. Basic ly-snippet with just ly-music in curly brackets
 2. Score and Staff structure with ly-music in new Staff context.
 3. Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
+
 TODO:
 * Handle include files
 

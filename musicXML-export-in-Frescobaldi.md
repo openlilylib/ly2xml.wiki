@@ -7,6 +7,7 @@ The script can roughly be divided into three different parts:
 3. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
 
 ## Development thoughts and ideas
+No inclusion of layout elements are intended at this point.
 
 # Development progress
 ## File structures supported

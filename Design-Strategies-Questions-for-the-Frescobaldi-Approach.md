@@ -8,8 +8,9 @@ PDF or a MusicXML file. There are many steps that LilyPond performs during parsi
 substituting variables, transposing, unfolding repeats, applying music functions up to engravers listening
 to music events and modifying the music. Just think of the extreme case of a whole algorithmic
 composition stuffed into Scheme code in LilyPond input files.  
-Trying to get all this by interpreting the input files (with a Python script) would actually mean *repeating everything LilyPond's
-parser can do*. And keeping the script in sync with LilyPond's parser development.  
+Trying to get all this by interpreting the input files (with a Python script) would actually mean
+**reimplementing everything LilyPond's parser does already**. And keeping the script in sync with LilyPond's
+parser development.  
 I really think what is needed is a shared approach, letting LilyPond itself do as much work as possible
 and use external tools for managing, merging and finishing everything.
 
@@ -17,9 +18,10 @@ In this document I will try to lay out my thoughts on a potentially promising de
 It is full of open questions but I hope it may serve as a more concrete starting point than
 the other document.
 
-Outline:
+### Relationship between LilyPond and Python processing
 
-- LIlyPond's part vs. Python part
-- Where to hook into LilyPond process
-- How to integrate in Frescobaldi
-- How to integrate in LilyPond later
+### Where to hook into LilyPond process
+
+### How to integrate in Frescobaldi
+
+### How to integrate in LilyPond later

@@ -11,7 +11,9 @@ The script can roughly be divided into three different parts:
 1. Basic ly-snippet with just ly-music in curly brackets
 2. Score and Staff structure with ly-music in new Staff context.
 3. Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
+TODO:
+* Handle include files
 
 ## MusicXML test suite
-The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported then exported to test the functionality of the script. If the output is without errors, the test case is added to the list below:
+The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported with musicxml2ly and then exported to test the functionality of the script. If the output is without errors, the test case is added to the list below:
 * 01a-Pitches-Pitches.xml

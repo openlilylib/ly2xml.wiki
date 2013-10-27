@@ -6,6 +6,8 @@ The script can roughly be divided into three different parts:
 2. The score is represented in an object/list structure where different variables etc are ordered in their right place in the score.
 3. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
 
+## Development thoughts and ideas
+
 # Development progress
 ## File structures supported
 1. Basic ly-snippet with just ly-music in curly brackets
@@ -20,5 +22,3 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 * 01a-Pitches-Pitches.xml
 
 ## Issues
-
-## Development thoughts and ideas

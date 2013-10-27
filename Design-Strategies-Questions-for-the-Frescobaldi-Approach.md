@@ -77,6 +77,14 @@ the score, just as MIDI output doesn't do that. This would dramatically reduce p
 
 ### Where to hook into LilyPond process
 
+The following is more or less guesswork because I don't know enough about how LilyPond actually processes
+a file, how C++, Scheme and included LilyPond code interact and which information is present and
+processed at which point.
+
+If it is really an engraver that listens to all musical events and that would be able to 'print' them
+in an intermediate file then one probably can simply write such an engraver and add it to the score
+context.
+
 ### How to integrate in Frescobaldi
 
 ### How to integrate in LilyPond later

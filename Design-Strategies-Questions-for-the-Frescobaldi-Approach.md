@@ -83,7 +83,15 @@ processed at which point.
 
 If it is really an engraver that listens to all musical events and that would be able to 'print' them
 in an intermediate file then one probably can simply write such an engraver and add it to the score
-context.
+context.  
+I think it would be best if such an engraver could work as straightforward as possible:
+Simply take the information of the musical event, 'enrich' it with contextual information and print it
+out as literally as possible (e.g. simply copying any names).
+
+For a future project trying to also translate layout information this engraver would additionally have to
+pass some information along to the stages when the grobs are actually laid out.
+E.g. tag the created grob with the id of the generated xml node (and perhaps with the position in the
+input file) so the layout information generated later can be linked to the musical information.
 
 ### How to integrate in Frescobaldi
 

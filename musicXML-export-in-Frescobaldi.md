@@ -7,7 +7,11 @@ The script can roughly be divided into three different parts:
 3. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
 
 ## Development thoughts and ideas
-No inclusion of layout elements are intended at this point.
+Export of a LilyPond score to musicXML can either contain the pure musical content
+or additionally the complete layout information, trying to preserve as much as possible
+from LilyPond's superior output.  
+The latter is much more complicated, therefore development concentrates on the content,
+inclusion of layout elements isn't intended at this point.
 
 # Development progress
 ## File structures supported

@@ -26,5 +26,6 @@ TODO:
 The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported with musicxml2ly and then exported to test the functionality of the script. If the output is without errors, the test case is added to the list below:
 * 01a-Pitches-Pitches.xml
 * 01b-Pitches-Intervals.xml
+* 02a-Rests-Durations.xml
 
 ## Issues

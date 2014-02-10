@@ -27,5 +27,6 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 * 01a-Pitches-Pitches.xml
 * 01b-Pitches-Intervals.xml
 * 02a-Rests-Durations.xml
+* 03a-Rhythm-Durations.xml
 
 ## Issues

@@ -3,8 +3,8 @@ In October 2013 the development of a musicXML-export function internal to Fresco
 
 The script can roughly be divided into three different parts:
 1. The source code is parsed with the help of Frescobaldi's internal representation.
-2. The score is represented in an object/list structure where different variables etc are ordered in their right place in the score.
-3. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
+1. The score is represented in an object/list structure where different variables etc are ordered in their right place in the score.
+1. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
 
 ## Development thoughts and ideas
 As a first aim Frescobaldi should be able to handle a workflow were a piece of music is imported to LilyPond source, the source is manipulated musically and then finally the source is exported (back) to MusicXML. This way LilyPond (through Frescobaldi) could be used an integrated part in a score creation process using several different applications were LilyPond needn't be the final destination.
@@ -17,16 +17,27 @@ The latter is much more complicated, therefore development concentrates on the c
 inclusion of layout elements isn't intended at this point.
 
 # Development progress
-## File structures supported
-1. Basic ly-snippet with just ly-music in curly brackets
-2. Score and Staff structure with ly-music in new Staff context.
-3. Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
+## File structures
+LilyPond source code can be structured in many different ways, these are supported by the export function:
+* Basic ly-snippet with just ly-music in curly brackets
+* Score and Staff structure with ly-music in new Staff context.
+* Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
 
-TODO:
+**To-do:**
 * Handle include files
 
+## Basic notation elements
+The following elements are supported, although not fully tested:
+
+**To-do:**
+
+## Advanced notation elements
+The following elements are supported, although not fully tested:
+
+**To-do:**
+
 ## Performed tests
-Tests carried out to try out the ability of the export fundction.
+Tests carried out to try out the ability of the export function.
 
 ### MusicXML test suite
 The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported with musicxml2ly and then exported to test the functionality of the script. If the output is without errors, the test case is added to the list below:

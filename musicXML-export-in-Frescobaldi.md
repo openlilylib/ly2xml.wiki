@@ -7,6 +7,9 @@ The script can roughly be divided into three different parts:
 3. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
 
 ## Development thoughts and ideas
+As a first aim Frescobaldi should be able to handle a workflow were a piece of music is imported to LilyPond source, the source is manipulated musically and then finally the source is exported (back) to MusicXML. This way LilyPond (through Frescobaldi) could be used an integrated part in a score creation process using several different applications were LilyPond needn't be the final destination.
+A side-effect of reaching this goal could be mentioned; Frescobaldi could be used as a text-based MusicXML creator. It would be much easier to write a piece of music using the LilyPond syntax than to write the XML-structure directly.
+
 Export of a LilyPond score to musicXML can either contain the pure musical content
 or additionally the complete layout information, trying to preserve as much as possible
 from LilyPond's superior output.  

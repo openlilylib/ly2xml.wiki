@@ -28,8 +28,11 @@ LilyPond source code can be structured in many different ways, these are support
 
 ## Basic notation elements
 The following elements are supported, although not fully tested:
+* Pitches in both absolute and relative mode.
+* Durations including dotted durations and tuplets
 
 **To-do:**
+* Articulations
 
 ## Advanced notation elements
 The following elements are supported, although not fully tested:

@@ -39,6 +39,8 @@ The following elements are supported, although not fully tested:
 **To-do:**
 * Articulations [simple]
 * Piano staff [medium]
+* Dynamics [simple]
+* Lyrics [medium]
 
 ## Advanced notation elements
 The following elements are supported, although not fully tested:

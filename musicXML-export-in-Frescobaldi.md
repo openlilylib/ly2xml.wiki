@@ -17,7 +17,11 @@ from LilyPond's superior output.
 The latter is much more complicated, therefore development concentrates on the content,
 inclusion of layout elements isn't intended at this point.
 
+## Current limitations
+currently the PipeSymbol (|) is needed to get a barline in the MusicXML although the bar checks are non-obligatory in LilyPond.
+
 # Development progress
+Some musical elements only require a simple conversion to be supported by the export function, while others require more complex implementation. To get an understanding of the level of difficulty and the time required to implement the elements not already supported by the export function a three-point scale is used (simple, medium, difficult).
 ## File structures
 LilyPond source code can be structured in many different ways, these are supported by the export function:
 * Basic ly-snippet with just ly-music in curly brackets
@@ -33,7 +37,8 @@ The following elements are supported, although not fully tested:
 * Durations including dotted durations and tuplets
 
 **To-do:**
-* Articulations
+* Articulations [simple]
+* Piano staff [medium]
 
 ## Advanced notation elements
 The following elements are supported, although not fully tested:

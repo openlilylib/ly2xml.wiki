@@ -55,7 +55,9 @@ Tests carried out to try out the ability of the export function.
 Scores designed to give an immediate overview of the current status of the export function:
 
 ### Export Demo (simple)
+textfiles: 
 original ly-file | exported XML-file | re-imported ly-file (musicxml2ly)
+
 images:
 original | re-imported (musicxml2ly) | re-imported (MuseScore) 
 

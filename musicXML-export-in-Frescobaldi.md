@@ -30,6 +30,7 @@ LilyPond source code can be structured in many different ways, these are support
 
 **To-do:**
 * Handle include files
+* Handle variables with incomplete bars (e g global = { \time 3/4 } )
 
 ## Basic notation elements
 The following elements are supported, although not fully tested:
@@ -37,7 +38,7 @@ The following elements are supported, although not fully tested:
 * Durations including dotted durations and tuplets
 
 **To-do:**
-* Articulations [simple]
+* Articulations and slurs [simple]
 * Piano staff [medium]
 * Dynamics [simple]
 * Lyrics [medium]
@@ -52,6 +53,11 @@ Tests carried out to try out the ability of the export function.
 
 ## Ongoing tests
 Scores designed to give an immediate overview of the current status of the export function:
+
+### Export Demo (simple)
+original ly-file | exported XML-file | re-imported ly-file (musicxml2ly)
+images:
+original | re-imported (musicxml2ly) | re-imported (MuseScore) 
 
 ## MusicXML test suite
 The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported with musicxml2ly and then exported to test the functionality of the script. If the output is without errors, the test case is added to the list below:

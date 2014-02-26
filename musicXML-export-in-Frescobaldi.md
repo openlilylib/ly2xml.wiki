@@ -56,6 +56,27 @@ Scores designed to give an immediate overview of the current status of the expor
 
 ### Export Demo (simple)
 textfiles: 
+[original ly-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo.ly) | exported XML-file | re-imported ly-file (musicxml2ly)
+
+images:
+[original](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo.png) | [re-imported (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-exp-1.png) | [re-imported (MuseScore) ](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-exp-mscz-1.png)
+
+### Sarabande (Bach)
+textfiles: 
+[original ly-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande.ly) | exported XML-file | re-imported ly-file (musicxml2ly)
+
+images:
+original | re-imported (musicxml2ly) | re-imported (MuseScore) 
+
+### LilyPond Demo
+textfiles: 
+[original ly-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/lilypond-demo.ly) | exported XML-file | re-imported ly-file (musicxml2ly)
+
+images:
+original | re-imported (musicxml2ly) | re-imported (MuseScore) 
+
+### Export Demo (advanced)
+textfiles: 
 original ly-file | exported XML-file | re-imported ly-file (musicxml2ly)
 
 images:

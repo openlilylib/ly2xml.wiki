@@ -27,10 +27,12 @@ LilyPond source code can be structured in many different ways, these are support
 * Basic ly-snippet with just ly-music in curly brackets
 * Score and Staff structure with ly-music in new Staff context.
 * Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
+* Simple variables with incomplete bars (e g global = { \time 3/4 } ).
 
 **To-do:**
 * Handle include files
-* Handle variables with incomplete bars (e g global = { \time 3/4 } )
+* More complex variables with incomplete bars.
+* Staffs with multiple voices.
 
 ## Basic notation elements
 The following elements are supported, although not fully tested:

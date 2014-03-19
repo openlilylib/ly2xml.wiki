@@ -70,6 +70,13 @@ textfiles:
 images:
 [original](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande.png) | [re-imported (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande-exp-1-page1.png) | re-imported (MuseScore) 
 
+_Slightly restructured source file_
+textfiles: 
+[original ly-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande-restruct.ly) | [exported XML-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande-restruct.xml) | [re-imported ly-file (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande-restruct-exp.ly)
+
+images:
+[original](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande-restruct.png) | [re-imported (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/bach-sarabande-restruct-exp.png) | re-imported (MuseScore) 
+
 ### LilyPond Demo
 textfiles: 
 [original ly-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/lilypond-demo.ly) | exported XML-file | re-imported ly-file (musicxml2ly)

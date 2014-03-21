@@ -28,20 +28,20 @@ LilyPond source code can be structured in many different ways, these are support
 * Score and Staff structure with ly-music in new Staff context.
 * Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
 * Simple variables with incomplete bars (e g global = { \time 3/4 } ).
+* Staffs with multiple voices.
 
 **To-do:**
 * Handle include files
 * More complex variables with incomplete bars.
-* Staffs with multiple voices.
 
 ## Basic notation elements
 The following elements are supported, although not fully tested:
 * Pitches in both absolute and relative mode.
 * Durations including dotted durations and tuplets
+* Piano staff
 
 **To-do:**
 * Articulations and slurs [simple]
-* Piano staff [medium]
 * Dynamics [simple]
 * Lyrics [medium]
 

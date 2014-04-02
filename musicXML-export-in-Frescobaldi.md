@@ -103,4 +103,5 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 ## Other tests
 
 # Issues
-Reported problems not yet fixed.
+Problems not yet fixed.
+Grace notes takes too many notes.

@@ -4,58 +4,31 @@ In October 2013 the development of a musicXML-export function internal to Fresco
 The script can roughly be divided into three different parts:
 
 1. The source code is parsed with the help of Frescobaldi's internal representation.
-1. The score is represented in an object/list structure where different variables etc are ordered in their right place in the score.
+1. The score is represented in an object/list structure suitable for the conversion to XML.
 1. This structure is looped part for part, bar for bar and a XML-tree is built, which is finally written to a file. 
 
 ## Development thoughts and ideas
-As a first aim Frescobaldi should be able to handle a workflow were a piece of music is imported to LilyPond source, the source is manipulated musically and then finally the source is exported (back) to MusicXML. This way LilyPond (through Frescobaldi) could be used an integrated part in a score creation process using several different applications were LilyPond needn't be the final destination.
+As a first aim Frescobaldi should be able to handle a workflow were a piece of music is imported to LilyPond source code, the source is manipulated musically and then finally the source is exported (back) to MusicXML. This way LilyPond (through Frescobaldi) could be used an integrated part in a score creation process using several different applications were LilyPond needn't be the final destination.
 Frescobaldi could even be used as a text-based MusicXML creator. It would be much easier to write a piece of music using the LilyPond syntax than to write the XML-structure directly.
 
-Export of a LilyPond score to musicXML can either contain the pure musical content
-or additionally the complete layout information, trying to preserve as much as possible
-from LilyPond's superior output.  
-The latter is much more complicated, therefore development concentrates on the content,
-inclusion of layout elements isn't intended at this point.
+Beyond this preliminary goal the aim is of course to be able to create a correct exported musicXML-file for most LilyPond source inputs, with the limitations listed below.
+
+Export of a LilyPond score to musicXML can either contain the pure musical content or additionally the complete layout information, trying to preserve as much as possible from LilyPond's superior output. The latter is much more complicated, therefore development concentrates on the content, inclusion of layout elements isn't intended at this point.
 
 ## Current limitations
-currently the PipeSymbol (|) is needed to get a barline in the MusicXML although the bar checks are non-obligatory in LilyPond.
+1. Currently the PipeSymbol (|) is needed to get a barline in the MusicXML output although the bar checks are non-obligatory in LilyPond.
+2. Music created with the help of Scheme code rather than with LilyPond's own syntax can not (currently) be exported.
 
 # Development progress
-Some musical elements only require a simple conversion to be supported by the export function, while others require more complex implementation. To get an understanding of the level of difficulty and the time required to implement the elements not already supported by the export function a three-point scale is used (simple, medium, difficult).
-## File structures
-LilyPond source code can be structured in many different ways, these are supported by the export function:
-* Basic ly-snippet with just ly-music in curly brackets
-* Score and Staff structure with ly-music in new Staff context.
-* Score and Staff structure with ly-music in separate variables as the output from musicxml2ly.
-* Simple variables with incomplete bars (e g global = { \time 3/4 } ).
-* Staffs with multiple voices.
+Thanks to an even better internal representation of the source code in Frescobaldi, the musicXML exporter is now more stable and can handle a wider variety of different structures. One of the main advantages is that this representation now can handle all variable substitutions even from an include file.
 
-**To-do:**
-* Handle include files
-* More complex variables with incomplete bars.
-
-## Basic notation elements
-The following elements are supported, although not fully tested:
-* Pitches in both absolute and relative mode.
-* Durations including dotted durations and tuplets
-* Piano staff
-
-**To-do:**
-* Articulations and slurs [simple]
-* Dynamics [simple]
-* Lyrics [medium]
-* midi-instruments [simple]
-
-## Advanced notation elements
-The following elements are supported, although not fully tested:
-
-**To-do:**
+The development is now quickly progressing towards a level where many notational elements can be exported. See the results of the performed tests below for more details of the progress. And feel free to make requests for features that is still missing.
 
 # Performed tests
 Tests carried out to try out the ability of the export function.
 
 ## Ongoing tests
-Scores designed to give an immediate overview of the current status of the export function:
+Scores designed to give an intermediate overview of the current status of the export function:
 
 ### Export Demo (simple)
 textfiles: 
@@ -102,6 +75,4 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 
 ## Other tests
 
-# Issues
-Problems not yet fixed.
-Grace notes takes too many notes.
+# Known issues

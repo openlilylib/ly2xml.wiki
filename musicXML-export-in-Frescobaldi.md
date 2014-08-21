@@ -27,7 +27,7 @@ The development is now quickly progressing towards a level where many notational
 # Performed tests
 Tests carried out to try out the ability of the export function.
 
-## Ongoing tests
+## Test scores
 Scores designed to give an intermediate overview of the current status of the export function:
 
 ### Export Demo (simple)
@@ -67,11 +67,24 @@ images:
 original | re-imported (musicxml2ly) | re-imported (MuseScore) 
 
 ## MusicXML test suite
-The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported with musicxml2ly and then exported to test the functionality of the script. If the output is without errors, the test case is added to the list below:
-* 01a-Pitches-Pitches.xml
-* 01b-Pitches-Intervals.xml
-* 02a-Rests-Durations.xml
-* 03a-Rhythm-Durations.xml
+The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond.org/doc/v2.17/input/regression/musicxml/collated-files.html) are imported with musicxml2ly and then exported back to musicXML to test the functionality of the script. You can follow the progress of these tests below. (Files marked with '?!' are only relevant for *import* tests.
+
+### Basics: Pitches, Rests, Rhythm
+- [x] 01a-Pitches-Pitches.xml
+- [x] 01b-Pitches-Intervals.xml
+- [x] 01c-Pitches-NoVoiceElement.xml ?!
+- [ ] 01d-Pitches-Microtones.xml
+- [ ] 01e-Pitches-ParenthesizedAccidentals.xml
+- [ ] 01f-Pitches-ParenthesizedMicrotoneAccidentals.xml
+- [ ] 02a-Rests-Durations.xml
+- [ ] 02b-Rests-PitchedRests.xml
+- [ ] 02c-Rests-MultiMeasureRests.xml
+- [ ] 02d-Rests-Multimeasure-TimeSignatures.xml
+- [ ] 02e-Rests-NoType.xml ?! *\partial not yet supported*
+- [x] 03a-Rhythm-Durations.xml
+- [ ] 03b-Rhythm-Backup.xml
+- [x] 03c-Rhythm-DivisionChange.xml ?!
+- [ ] 03d-Rhythm-DottedDurations-Factors.xml
 
 ## Other tests
 

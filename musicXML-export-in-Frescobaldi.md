@@ -73,11 +73,11 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 - [x] 01a-Pitches-Pitches.xml
 - [x] 01b-Pitches-Intervals.xml
 - [x] 01c-Pitches-NoVoiceElement.xml ?!
-- [ ] 01d-Pitches-Microtones.xml
-- [ ] 01e-Pitches-ParenthesizedAccidentals.xml
-- [ ] 01f-Pitches-ParenthesizedMicrotoneAccidentals.xml
+- [x] 01d-Pitches-Microtones.xml
+- [x] 01e-Pitches-ParenthesizedAccidentals.xml *cautionary, parentheses implemented*
+- [x] 01f-Pitches-ParenthesizedMicrotoneAccidentals.xml
 - [ ] 02a-Rests-Durations.xml
-- [ ] 02b-Rests-PitchedRests.xml
+- [x] 02b-Rests-PitchedRests.xml
 - [ ] 02c-Rests-MultiMeasureRests.xml
 - [ ] 02d-Rests-Multimeasure-TimeSignatures.xml
 - [ ] 02e-Rests-NoType.xml ?! *\partial not yet supported*
@@ -85,6 +85,16 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 - [ ] 03b-Rhythm-Backup.xml
 - [x] 03c-Rhythm-DivisionChange.xml ?!
 - [ ] 03d-Rhythm-DottedDurations-Factors.xml
+
+### Staff attributes: Time signatures, Clefs, Key signatures
+- [x] 11a-TimeSignatures.xml
+- [ ] 11b-TimeSignatures-NoTime.xml ?!
+- [ ] 11c-TimeSignatures-CompoundSimple.xml
+- [ ] 11d-TimeSignatures-CompoundMultiple.xml
+- [ ] 11e-TimeSignatures-CompoundMixed.xml
+- [ ] 11f-TimeSignatures-SymbolMeaning.xml
+- [ ] 11g-TimeSignatures-SingleNumber.xml
+- [ ] 11h-TimeSignatures-SenzaMisura.xml
 
 ## Other tests
 

@@ -95,9 +95,9 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 - [ ] 11f-TimeSignatures-SymbolMeaning.xml
 - [ ] 11g-TimeSignatures-SingleNumber.xml
 - [ ] 11h-TimeSignatures-SenzaMisura.xml
-- [ ] 12a-Clefs.xml
+- [x] 12a-Clefs.xml
 - [x] 12b-Clefs-NoKeyOrClef.xml ?!
-- [ ] 13a-KeySignatures.xml
+- [x] 13a-KeySignatures.xml
 - [ ] 13b-KeySignatures-ChurchModes.xml
 - [ ] 13c-KeySignatures-NonTraditional.xml
 - [ ] 13d-KeySignatures-Microtones.xml

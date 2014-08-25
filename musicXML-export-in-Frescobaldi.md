@@ -103,6 +103,18 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 - [ ] 13d-KeySignatures-Microtones.xml
 - [ ] 14a-StaffDetails-LineChanges.xml
 
+###Note settings: Chorded notes, note heads, tuplets, grace notes
+- [x] 21a-Chord-Basic.xml
+- [x] 21b-Chords-TwoNotes.xml
+- [x] 21c-Chords-ThreeNotesDuration.xml
+- [ ] 21d-Chords-SchubertStabatMater.xml
+- [ ] 21e-Chords-PickupMeasures.xml
+- [ ] 21f-Chord-ElementInBetween.xml
+- [ ] 22a-Noteheads.xml
+- [ ] 22b-Staff-Notestyles.xml
+- [ ] 22c-Noteheads-Chords.xml
+- [ ] 22d-Parenthesized-Noteheads.xml
+
 ## Other tests
 
 # Known issues

@@ -114,6 +114,22 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 - [ ] 22b-Staff-Notestyles.xml
 - [ ] 22c-Noteheads-Chords.xml
 - [ ] 22d-Parenthesized-Noteheads.xml
+- [ ] 23a-Tuplets.xml
+- [ ] 23b-Tuplets-Styles.xml
+- [ ] 23c-Tuplet-Display-NonStandard.xml
+- [ ] 23d-Tuplets-Nested.xml
+- [ ] 23e-Tuplets-Tremolo.xml
+- [ ] 23f-Tuplets-DurationButNoBracket.xml
+- [ ] 24a-GraceNotes-exp.ly
+- [ ] 24a-GraceNotes-exp.xml
+- [ ] 24a-GraceNotes.ly
+- [ ] 24a-GraceNotes.pdf
+- [ ] 24a-GraceNotes.xml
+- [ ] 24b-ChordAsGraceNote.xml
+- [ ] 24c-GraceNote-MeasureEnd.xml
+- [ ] 24d-AfterGrace.xml
+- [ ] 24e-GraceNote-StaffChange.xml
+- [ ] 24f-GraceNote-Slur.xml
 
 ## Other tests
 

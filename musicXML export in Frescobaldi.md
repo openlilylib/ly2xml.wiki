@@ -132,15 +132,15 @@ The XML-files in [LilyPond's unofficial MusicXML test suite](http://www.lilypond
 - [ ] 31c-MetronomeMarks.xml
 - [ ] 32a-Notations.xml
 - [ ] 32b-Articulations-Texts.xml
-- [ ] 32c-MuvltipleNotationChildren.xml ?!
+- [x] 32c-MuvltipleNotationChildren.xml ?!
 - [ ] 32d-Arpeggio.xml
 - [ ] 33a-Spanners.xml
 - [x] 33b-Spanners-Tie.xml
-- [ ] 33c-Spanners-Slurs.xml
+- [x] 33c-Spanners-Slurs.xml
 - [ ] 33d-Spanners-OctaveShifts.xml
 - [ ] 33e-Spanners-OctaveShifts-InvalidSize.xml
-- [ ] 33f-Trill-EndingOnGraceNote.xml
-- [ ] 33g-Slur-ChordedNotes.xml
+- [x] 33f-Trill-EndingOnGraceNote.xml
+- [x] 33g-Slur-ChordedNotes.xml
 - [ ] 33h-Spanners-Glissando.xml
 - [ ] 33i-Ties-NotEnded.xml
 

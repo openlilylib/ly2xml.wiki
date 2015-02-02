@@ -32,10 +32,10 @@ Scores designed to give an intermediate overview of the current status of the ex
 
 ### Export Demo (simple)
 textfiles: 
-[original ly-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo.ly) | [exported XML-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-exp.xml) | [re-imported ly-file (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-exp-1.ly)
+[original ly-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo.ly) | [exported XML-file](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo.xml) | [re-imported ly-file (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-reimp.ly)
 
 images:
-[original](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo.png) | [re-imported (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-exp-1.png) | [re-imported (MuseScore) ](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-exp-mscz-1.png)
+[original](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo.png) | [re-imported (musicxml2ly)](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-reimp.png) | [re-imported (MuseScore) ](https://github.com/openlilylib/ly2xml/blob/master/test-files/export-demo-exp-mscz-1.png)
 
 ### Sarabande (Bach)
 textfiles: 
